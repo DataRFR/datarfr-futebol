@@ -11,7 +11,6 @@ Cada ciclo tem **1 tutorial** (construímos a ferramenta com ajuda de IA) e **~3
 
 | Ciclo | Ferramenta | Página do painel | Análises |
 |---|---|---|---|
-| 0 | Trailer do canal | — | — |
 | 1 | Mapa de chutes + xG | 🎯 Mapa de chutes | Messi no Barça · Final da Copa 2022 · Artilheiros da Euro 2024 |
 | 2 | Rede de passes + passes progressivos | 🕸️ Rede de passes | a definir |
 | 3 | Radar de jogador (percentis por 90 min) | 📡 Radar de jogador | a definir |
