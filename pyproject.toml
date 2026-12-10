@@ -1,0 +1,13 @@
+[project]
+name = "futebol"
+version = "0.1.0"
+description = "Ferramentas de análise de futebol do canal DataRFR"
+requires-python = ">=3.10"
+dependencies = ["statsbombpy", "pandas", "matplotlib", "mplsoccer"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["futebol"]

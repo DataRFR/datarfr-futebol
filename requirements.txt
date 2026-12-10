@@ -1,0 +1,8 @@
+# Bibliotecas usadas no projeto
+statsbombpy     # baixa os dados abertos da StatsBomb
+pandas          # tabelas de dados
+matplotlib      # gráficos
+mplsoccer       # desenha campos de futebol
+streamlit       # o painel interativo
+jupyter         # notebooks dos vídeos
+-e .            # instala o nosso pacote "futebol"
